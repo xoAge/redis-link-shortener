@@ -1,6 +1,6 @@
 # redis-link-shortener
 
-![CI](https://github.com/xoAge/redis-link-shortener/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/xoAge/redis-link-shortener/actions/workflows/ci.yml/badge.svg)](https://github.com/xoAge/redis-link-shortener/actions/workflows/ci.yml)
 
 Учебный консольный сервис сокращения ссылок на **Java 21** и **Redis**. 
 Проект показывает, как использовать Redis для кеширования, TTL, 
